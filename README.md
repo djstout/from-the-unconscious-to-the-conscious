@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.epub"><b>Anamnesis Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.pdf"><b>Anamnesis Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.pdf"><b>Anamnesis Edition PDF</b></a> ·
+  <a href="https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.mobi"><b>Kindle MOBI</b></a><br>
   <a href="https://archive.org/download/fromunconscioust00geleiala/fromunconscioust00geleiala.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/from-the-unconscious-to-the-conscious/releases">All releases</a>
 </p>
@@ -34,6 +35,7 @@ read it comfortably on a phone or e-reader, or print it.
 |---|---|
 | [**EPUB**](https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the Contents and the notes are links. |
 | [**PDF**](https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.pdf) | For a computer, or for printing: 349 pages at 6 × 9 inches, with every link working. |
+| [**MOBI**](https://github.com/djstout/from-the-unconscious-to-the-conscious/releases/latest/download/From.the.Unconscious.to.the.Conscious.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
 
