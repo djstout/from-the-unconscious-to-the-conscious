@@ -56,7 +56,7 @@ OUT = ROOT / "build" / f"{TITLE}.epub"
 BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/from-the-unconscious-to-the-conscious/1921"))
 
 # The Anamnesis Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
+EDITION, EDITION_YEAR, EDITOR = "1.1", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/from-the-unconscious-to-the-conscious"
 SCAN = "https://archive.org/details/fromunconscioust00geleiala"
 

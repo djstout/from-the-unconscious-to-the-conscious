@@ -31,6 +31,7 @@ PRINT_CSS = """
 }
 @page cover { margin: 0; @top-center { content: none } @bottom-center { content: none } }
 @page front { @top-center { content: none } @bottom-center { content: none } }
+@page divider { @top-center { content: none } @bottom-center { content: none } }
 @page :blank { @top-center { content: none } @bottom-center { content: none } }
 
 html { font-family: "Iowan Old Style", "Palatino", "Georgia", serif; font-size: 10.5pt; }
@@ -38,6 +39,8 @@ body { padding: 0; margin: 0; }
 section.chapter { page-break-before: always; }
 section.cover-page { page: cover; }
 section.front { page: front; }
+section.divider { page: divider; }
+.title-page, .title-page p, .title-page h1 { hyphens: none; -webkit-hyphens: none; }
 .chapter-header h1, .chapter-header .chapter-title, .part-header.solo .part-title { string-set: chapter content(); bookmark-level: 1; }
 h2, h3, h4 { bookmark-level: none; }
 .cover-page img { display: block; width: 6in; height: 9in; object-fit: cover; }
@@ -103,7 +106,15 @@ def main():
             continue
         b = fix_links(body_of((oebps / f).read_text(encoding="utf-8")), here)
         b = re.sub(r'\bTap (any|a|the)\b', r'Click \1', b).replace(" tap ", " click ")
-        cls = "chapter front" if here == "title" else "chapter"
+        is_divider = (
+            here != "title"
+            and '<p>' not in b
+            and '<p class="first">' not in b
+            and ('part-header' in b or 'chapter-header' in b)
+            and 'toc-list' not in b
+            and 'title-page' not in b
+        )
+        cls = "chapter front" if here == "title" else ("chapter divider" if is_divider else "chapter")
         sections.append(f'<section class="{cls}" id="{here}">{b}</section>')
 
     css = (oebps / "style.css").read_text(encoding="utf-8")
@@ -111,7 +122,7 @@ def main():
 <html lang="en"><head><meta charset="utf-8"/>
 <title>From the Unconscious to the Conscious</title>
 <meta name="author" content="Gustave Geley"/>
-<meta name="description" content="Volume I; first edition (Cambridge University Press, 1921), Anamnesis Edition"/>
+<meta name="description" content="Translated by Stanley De Brath (Harper &amp; Brothers, 1921), Anamnesis Edition"/>
 <style>{css}</style><style>{PRINT_CSS}</style></head>
 <body>
 {chr(10).join(sections)}

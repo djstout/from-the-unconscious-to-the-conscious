@@ -23,6 +23,8 @@ a {
   text-indent: 0;
   margin-left: 0;
   margin-right: 0;
+  hyphens: none;
+  -webkit-hyphens: none;
 }
 .edition-tag {
   font-size: 0.78em;
@@ -330,7 +332,11 @@ a.fn-ref {
   text-decoration: none;
   color: #1b355c;
   font-weight: bold;
-  padding: 0 0.14em;
+  padding: 0 0.06em;
+}
+a.fn-ref sup {
+  font-size: 1em;
+  vertical-align: baseline;
 }
 section.footnotes {
   margin-top: 2em;
@@ -1083,14 +1089,15 @@ p.abstract-section {
 p.toc-summary {
   margin-left: 1.2em;
 }
-/* the plates: a photograph and its caption to a page */
+/* the plates: a photograph and its caption to a page (CREngine-safe, zero vh) */
 div.figure.plate {
   page-break-before: always;
   break-before: page;
 }
 div.figure.plate p.figure-img img {
-  max-height: 82vh;
-  width: auto;
+  width: 78%;
+  max-width: 100%;
+  height: auto;
 }
 table.summary caption {
   text-align: center;
